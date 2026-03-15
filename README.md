@@ -96,8 +96,8 @@ Seleccionar E2E Testing y correr los archivos:
 ## Credenciales de prueba
 
 Usuario administrador:
-- Email: admin@test.com
-- Password: 123456
+- Email: admin@prueba.com
+- Password: admin321
 
 ## Aprendizajes
 
