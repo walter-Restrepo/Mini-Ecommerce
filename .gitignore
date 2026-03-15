@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Variables de entorno
+.env
+*.env
+
+# Angular
+dist/
+.angular/
+frontend/dist/
+frontend/.angular/
+
+# Cypress
+frontend/cypress/videos/
+frontend/cypress/screenshots/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

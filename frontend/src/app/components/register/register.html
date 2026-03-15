@@ -1,0 +1,70 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-4">
+      <div class="card shadow">
+        <div class="card-body p-4">
+          <h3 class="text-center mb-4"> Crear cuenta</h3>
+
+          <div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+          <div *ngIf="success" class="alert alert-success">{{ success }}</div>
+
+          <form (ngSubmit)="onSubmit()">
+            <div class="mb-3">
+              <label class="form-label fw-bold">Nombre completo</label>
+              <input
+                type="text"
+                class="form-control"
+                [(ngModel)]="form.name"
+                name="name"
+                placeholder="Tu nombre"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-bold">Email</label>
+              <input
+                type="email"
+                class="form-control"
+                [(ngModel)]="form.email"
+                name="email"
+                placeholder="tu@email.com"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-bold">Contraseña</label>
+              <input
+                type="password"
+                class="form-control"
+                [(ngModel)]="form.password"
+                name="password"
+                placeholder="Mínimo 6 caracteres"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-bold">Confirmar contraseña</label>
+              <input
+                type="password"
+                class="form-control"
+                [(ngModel)]="form.confirmPassword"
+                name="confirmPassword"
+                placeholder="Repite tu contraseña"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-success w-100" [disabled]="loading">
+              {{ loading ? 'Creando cuenta...' : 'Registrarse' }}
+            </button>
+          </form>
+
+          <hr />
+          <p class="text-center mb-0">
+            ¿Ya tienes cuenta?
+            <a routerLink="/login">Inicia sesión</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
